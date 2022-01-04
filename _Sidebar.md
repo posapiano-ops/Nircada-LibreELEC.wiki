@@ -1,6 +1,7 @@
 ## Getting started
 
 * [Why NircadaOS](Why-NircadaOS)
-## Support
+* [Image flashing methods](Image-flashing-methods)
 
+## Support
 * [FAQ](FAQ)
