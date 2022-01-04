@@ -1,6 +1,6 @@
 ## Getting started
 
-* [Why Nircada OS](Why-NircadaOS)
+* [Why NircadaOS](Why-NircadaOS)
 ## Support
 
 * [FAQ](FAQ)
