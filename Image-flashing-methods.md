@@ -7,8 +7,8 @@ On Windows you will need two additional tools, that can:
 
 ## Install required tools
 Install 7-Zip and Win32DiskImager. You can download them using the links above.
-## Decompress the downloaded Lakka image file
-Using Windows File Explorer navigate to folder where you have save the downloaded Lakka image file (`NircadaOS-*.img.gz`). Right click on it and select 7-Zip -> Extract here. You will get decompressed file (`NircadaOS-*.img`).
+## Decompress the downloaded NircadaOS image file
+Using Windows File Explorer navigate to folder where you have save the downloaded NircadaOS image file (`NircadaOS-*.img.gz`). Right click on it and select 7-Zip -> Extract here. You will get decompressed file (`NircadaOS-*.img`).
 
 ## Determine your SD/USB drive
 Plug in your SD card / USB thumb drive. Windows should give you the drive letter. Please note this for next step.
@@ -70,7 +70,7 @@ Wait for the prompt and you can unplug your USB thumb drive / eject your SD card
 # MacOS
 
 ## Decompressing the downloaded NircadaOS image
-Navigate to the location where you have downloaded the Lakka image. Double click the file to decompress it.
+Navigate to the location where you have downloaded the NircadaOS image. Double click the file to decompress it.
 
 ## Determining your SD/USB drive
 First, you need to know the location of your your SD/USB drive. Open a Console and list your current drives and partitions before inserting the SD card / USB thumb drive:
