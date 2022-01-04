@@ -1,4 +1,4 @@
-Welcome to the official documentation of Nircada OS!
+Welcome to the official documentation of NircadaOS!
 
 NircadaOS is a lightweight Linux distribution that transforms a small computer into a full blown arcade game console.
 
