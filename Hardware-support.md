@@ -1,5 +1,6 @@
-This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that NircadaOS has been made to transform a dedicated machine into a game console.## Which systems are supported?
+This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that NircadaOS has been made to transform a dedicated machine into a game console.
 
+## Which systems are supported?
 This table shows which systems can be emulated on each of our supported hardware.
 
 |                 |RPi0     |RPi1 |RPi2 |RPi3 |PC |
