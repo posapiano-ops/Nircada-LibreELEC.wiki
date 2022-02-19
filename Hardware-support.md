@@ -1,56 +1,7 @@
 This page is a compilation of remarks that will help you choose the best hardware for your intended use case. Please remember that NircadaOS has been made to transform a dedicated machine into a game console.
 
 ## Which systems are supported?
-This table shows which systems can be emulated on each of our supported hardware.
 
-|                 |RPi0     |RPi1 |RPi2 |RPi3 |PC |
-|-----------------|---------|-----|-----|-----|---|
-|2048             |A        |A    |A    |A    |A  |
-|3DO              |-        |-    |-    |-    |A  |
-|Atari 2600       |?        |A    |A    |A    |A  |
-|Atari 7800       |?        |-    |-    |A    |A  |
-|Atari Jaguar     |?        |?    |?    |?    |A  |
-|Atari Lynx       |?        |A    |A    |A    |A  |
-|Cave Story       |?        |B    |A    |A    |A  |
-|Dinothawr        |?        |A    |A    |A    |A  |
-|Doom             |?        |A    |A    |A    |A  |
-|FB Alpha         |-        |C    |B    |A    |A  |
-|FFmpeg           |-        |D    |?    |?    |B  |
-|Game Boy         |A        |A    |A    |A    |A  |
-|Game Boy Advance |C        |B    |A    |A    |A  |
-|Game Boy Color   |A        |A    |A    |A    |A  |
-|Game Gear        |A        |A    |A    |A    |A  |
-|Lutro            |-        |?    |?    |A    |A  |
-|Master System    |A        |A    |A    |A    |A  |
-|Mega Drive       |A        |A    |A    |A    |A  |
-|NES              |A        |B    |A    |A    |A  |
-|Neo Geo Pocket   |-        |-    |A    |A    |A  |
-|Nintendo 3DS     |-        |-    |-    |-    |A  |
-|Nintendo 64      |-        |-    |C    |B    |A  |
-|Nintendo DS      |-        |-    |-    |-    |A  |
-|Nintendo GC      |-        |-    |-    |-    |A  |
-|PCEngine         |A        |A    |A    |A    |A  |
-|PCEngine CD      |B        |B    |A    |A    |A  |
-|PC-FX            |-        |-    |-    |-    |A  |
-|PlayStation      |-        |-    |B    |A    |A  |
-|PSP              |-        |-    |C    |B    |A  |
-|Quake            |?        |?    |?    |?    |?  |
-|Sega 32X         |?        |?    |A    |A    |A  |
-|Sega CD          |?        |?    |?    |?    |?  |
-|SuperNES         |C        |C    |B    |B    |A  |
-|Vectrex          |A        |A    |A    |A    |A  |
-|Virtual Boy      |-        |-    |-    |-    |A  |
-|WonderSwan Color |-        |-    |?    |A    |A  |
-
-Note: The hardware of a PC can vary significantly, this impacts performance accordingly. Also note that Nintendo 64 currently fails on 32 bit PC.
-
-Meaning of grades:
-    
-    A = Most games are playable at full speed
-    B = Sometimes lag, or may need overclocking, or need a little frameskipping
-    C = Slow, but some games are playable, could be improved in the future
-    D = Very slow, but at least one game is playable
-    - = Not packaged, or will never be playable, or has a huge bug preventing playing
 ### Raspberry Pi
 
 **CPU:** BCM2835  
