@@ -10,8 +10,11 @@
 * [ROMs](ROMs)
 * [BIOSes](BIOSes)
   * [Verifying MD5 Checksums](Verifying-MD5-Checksums)
+* [Playlists](Playlists)
 ## Configuring NircadaOS
 * [The bootloader](The-bootloader)
+## Emulator tips
+ * [Arcade](Arcade)
 ## Advanced usage
 * [Serving ROMs from a NAS](Serving-ROMs-from-a-NAS)
 ## Support
